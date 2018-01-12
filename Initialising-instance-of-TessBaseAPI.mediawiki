@@ -1,5 +1,6 @@
 ### Example how to create an instance of the TessBaseAPI
 
+```c++
 string dataPath= "./tessdata/";
 string language = "eng";
 OcrEngineMode oem = OcrEngineMode.DEFAULT;
@@ -15,3 +16,4 @@ if (!tessBaseAPI.Init(dataPath, language, oem))
 
 // Set the Page Segmentation mode
 tessBaseAPI.SetPageSegMode(psm);
+```
