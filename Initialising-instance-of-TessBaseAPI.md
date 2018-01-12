@@ -1,4 +1,5 @@
-1. ### Example how to create an instance of the TessBaseAPI
+## How to create an instance of the TessBaseAPI
+1. ### Example 1 
 
 ```c#
 string dataPath= "./tessdata/";
