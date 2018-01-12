@@ -1,6 +1,6 @@
 ### Example how to create an instance of the TessBaseAPI
 
-```c++
+```c#
 string dataPath= "./tessdata/";
 string language = "eng";
 OcrEngineMode oem = OcrEngineMode.DEFAULT;
