@@ -19,7 +19,7 @@ if (!tessBaseAPI.Init(dataPath, language, oem))
 tessBaseAPI.SetPageSegMode(psm);
 ```
 
-1. ### Example 2 
+2. ### Example 2 
 
 ```c#
 string dataPath = "./tessdata/";
