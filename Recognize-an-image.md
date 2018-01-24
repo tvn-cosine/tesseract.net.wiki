@@ -1,1 +1,29 @@
-1.
+## How to recognize an image using tesseract.net
+1. ### Example 1 
+
+```c#
+string dataPath = "./tessdata/";
+string language = "eng";
+string inputImage = "./input.pnf";
+OcrEngineMode oem = OcrEngineMode.DEFAULT;
+PageSegmentationMode psm = PageSegmentationMode.AUTO_OSD;
+
+TessBaseAPI tessBaseAPI = new TessBaseAPI();
+
+// Initialize tesseract-ocr 
+if (!tessBaseAPI.Init(dataPath, language, oem))
+{
+   throw new Exception("Could not initialize tesseract.");
+}
+
+// Set the Page Segmentation mode
+tessBaseAPI.SetPageSegMode(psm);
+
+// Set the input image
+Pix pix = tessBaseAPI.SetImage(inputFile);
+
+// Recognize image
+tessBaseAPI.Recognize();
+
+ResultIterator resultIterator = tessBaseAPI.GetIterator();
+```
