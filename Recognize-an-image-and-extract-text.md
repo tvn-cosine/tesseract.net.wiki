@@ -35,4 +35,6 @@ do
    stringBuilder.Append(resultIterator.GetUTF8Text(pageIteratorLevel));
 } while (resultIterator.Next(pageIteratorLevel));
 
+tessBaseAPI.Dispose();
+pix.Dispose();
 ```
