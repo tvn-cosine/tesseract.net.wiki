@@ -18,3 +18,14 @@ if (!tessBaseAPI.Init(dataPath, language, oem))
 // Set the Page Segmentation mode
 tessBaseAPI.SetPageSegMode(psm);
 ```
+
+1. ### Example 2 
+
+```c#
+string dataPath = "./tessdata/";
+string language = "eng";
+OcrEngineMode oem = OcrEngineMode.DEFAULT;
+PageSegmentationMode psm = PageSegmentationMode.AUTO_OSD;
+
+TessBaseAPI tessBaseAPI = new TessBaseAPI(dataPath, language, oem, psm);
+```
