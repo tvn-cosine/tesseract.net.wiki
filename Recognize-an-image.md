@@ -28,5 +28,11 @@ tessBaseAPI.Recognize();
 ResultIterator resultIterator = tessBaseAPI.GetIterator();
 
 // extract text from result iterator
-string text = resultIterator.GetUTF8Text(PageIteratorLevel.RIL_PARA);
+StringBuilder stringBuilder = new StringBuilder();
+PageIteratorLevel pageIteratorLevel = PageIteratorLevel.RIL_PARA;
+do
+{
+   stringBuilder.Append(resultIterator.GetUTF8Text(pageIteratorLevel));
+} while (resultIterator.Next(pageIteratorLevel));
+
 ```
