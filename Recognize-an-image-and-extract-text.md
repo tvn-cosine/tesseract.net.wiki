@@ -1,4 +1,4 @@
-## How to recognize an image using tesseract.net
+## How to recognize an image and extract the text using TessBaseApi
 1. ### Example 1 
 
 ```c#
