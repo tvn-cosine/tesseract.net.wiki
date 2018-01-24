@@ -27,7 +27,7 @@ tessBaseAPI.Recognize();
 
 ResultIterator resultIterator = tessBaseAPI.GetIterator();
 
-// extract text from result iterator
+// Extract text from result iterator
 StringBuilder stringBuilder = new StringBuilder();
 PageIteratorLevel pageIteratorLevel = PageIteratorLevel.RIL_PARA;
 do
