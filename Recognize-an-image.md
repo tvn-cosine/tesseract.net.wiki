@@ -4,7 +4,7 @@
 ```c#
 string dataPath = "./tessdata/";
 string language = "eng";
-string inputImage = "./input.pnf";
+string inputFile = "./input.pnf";
 OcrEngineMode oem = OcrEngineMode.DEFAULT;
 PageSegmentationMode psm = PageSegmentationMode.AUTO_OSD;
 
