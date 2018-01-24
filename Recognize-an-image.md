@@ -26,4 +26,7 @@ Pix pix = tessBaseAPI.SetImage(inputFile);
 tessBaseAPI.Recognize();
 
 ResultIterator resultIterator = tessBaseAPI.GetIterator();
+
+// extract text from result iterator
+string text = resultIterator.GetUTF8Text(PageIteratorLevel.RIL_PARA);
 ```
